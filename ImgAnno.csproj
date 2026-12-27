@@ -13,6 +13,11 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- The test project lives below this folder; keep its files out of the app. -->
+    <Compile Remove="tests/**;publish/**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Using Include="System.IO" />
     <Using Include="System.Globalization" />
     <Using Include="System.Windows" />
